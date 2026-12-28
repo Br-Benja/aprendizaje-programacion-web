@@ -5,13 +5,13 @@ export default {
   ej1: null,
 
   // 2. ¿Qué código de estado devuelve /no-existe ?
-  ej2: null,
+  ej2: 404,
 
   // 3. ¿Qué código de estado devuelve /viejo ?
-  ej3: null,
+  ej3: 301,
 
   // 4. ¿A qué ruta te manda /viejo ? (mira el encabezado Location)
-  ej4: null,
+  ej4: "/hora",
 
   // 5. ¿Qué Content-Type tiene /api/materia ?
   ej5: null,
