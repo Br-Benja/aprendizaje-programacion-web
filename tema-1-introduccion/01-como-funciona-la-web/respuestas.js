@@ -2,7 +2,7 @@
 // Los textos van entre comillas ("hola") y los números sin comillas (200).
 export default {
   // 1. ¿Qué método HTTP usa el navegador cuando escribes una dirección y das Enter?
-  ej1: null,
+  ej1: "GET",
 
   // 2. ¿Qué código de estado devuelve /no-existe ?
   ej2: 404,
